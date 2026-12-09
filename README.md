@@ -1,6 +1,6 @@
 # IPv4 Routing & Packet Forwarding
 
-A Python networking project exploring IPv4 router data-plane forwarding and control-plane route computation in a Linux/Mininet environment. Completed as part of ECE 358 (Computer Networks) at the University of Waterloo.
+A Python networking project exploring IPv4 router data-plane forwarding and control-plane route computation in a Linux/Mininet environment.
 
 ## Overview
 
