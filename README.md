@@ -43,23 +43,3 @@ Python 3, Scapy, Mininet, Linux, IPv4, CIDR, Dijkstra's algorithm, TCP/IP networ
 | --- | --- |
 | `router_fw.py` | User-space packet forwarding, LPM and TTL policies |
 | `task2_dijkstra.py` | Weighted topology, route computation and Linux route installation |
-
-## Running the project
-
-Use an isolated Linux/Mininet VM with Python 3, Mininet and Scapy installed. Network-emulation commands require appropriate privileges.
-
-Print the calculated routing tables without starting the network:
-
-```bash
-python3 task2_dijkstra.py --print-tables
-```
-
-Run the multi-router simulation in the isolated VM:
-
-```bash
-sudo python3 task2_dijkstra.py --test
-```
-
-The data-plane forwarder requires the matching Task 1 topology and interface configuration from the course environment. Course-provided launchers, grading scripts, tests and lab instructions are intentionally excluded from this repository.
-
-Do not import or run the forwarder on a production machine: it changes the kernel IPv4 forwarding setting at module load time. The simulation script also performs local Mininet/controller cleanup.
