@@ -63,11 +63,3 @@ sudo python3 task2_dijkstra.py --test
 The data-plane forwarder requires the matching Task 1 topology and interface configuration from the course environment. Course-provided launchers, grading scripts, tests and lab instructions are intentionally excluded from this repository.
 
 Do not import or run the forwarder on a production machine: it changes the kernel IPv4 forwarding setting at module load time. The simulation script also performs local Mininet/controller cleanup.
-
-## Verification
-
-Offline checks of the uploaded implementation confirmed six representative LPM selections, three TTL policy lookups, and all 15 expected Dijkstra route-table entries. Live packet forwarding, ping, traceroute and Mininet integration tests were not rerun during portfolio preparation.
-
-## Academic context
-
-This repository contains implementations from a graded academic lab and may include course-provided scaffolding. It is intended for private portfolio use, subject to course and university rules. The original lab handout and separate course-provided testing/utility scripts are not included.
